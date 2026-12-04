@@ -1,0 +1,123 @@
+
+[
+  {
+    "id": 1,
+    "name": "Ooty Tour Package",
+    "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358",
+    "description": "Enjoy tea gardens, green hills and beautiful mountain views.",
+    "price": "₹9,999",
+    "duration": 4,
+    "destination": "Ooty",
+    "highlights": ["Tea Gardens", "Mountain Views", "Nature Walk"],
+    "status": "Available"
+
+  },
+  {
+    "id": 2,
+    "name": "Kashmir Tour Package",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d",
+    "description": "Explore Dal Lake, beautiful valleys and snow-covered mountains.",
+    "price": "₹15,000",
+    "duration": 6,
+    "destination": "Kashmir",
+    "highlights": ["Dal Lake", "Snow Mountains", "Beautiful Valleys"],
+    "status": "Available"
+
+  },
+  {
+    "id": 3,
+    "name": "Manali Tour Package",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+    "description": "Enjoy snowfall, mountain adventures and peaceful nature.",
+    "price": "₹12,999",
+    "duration": 5,
+    "destination": "Manali",
+    "highlights": ["Snowfall", "Mountain Trekking", "Adventure Activities"],
+    "status": "Book"
+
+  },
+  {
+    "id": 4,
+    "name": "Goa Beach Package",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+    "description": "Relax on beautiful beaches and enjoy water sports.",
+    "price": "₹8,999",
+    "duration": 4,
+    "destination": "Goa",
+    "highlights": ["Beach Visit", "Water Sports", "Sunset Views"],
+    "status": "Available"
+
+  },
+  {
+    "id": 5,
+    "name": "Kerala Tour Package",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+    "description": "Explore Munnar hills, backwaters and beautiful greenery.",
+    "price": "₹14,999",
+    "duration": 5,
+    "destination": "Kerala",
+    "highlights": ["Munnar Hills", "Houseboat", "Backwaters"],
+    "status": "unavailable"
+
+  },
+  {
+    "id": 6,
+    "name": "Jaipur Heritage Package",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+    "description": "Discover royal palaces, forts and Rajasthani culture.",
+    "price": "₹7,999",
+    "duration": 3,
+    "destination": "Jaipur",
+    "highlights": ["Hawa Mahal", "Amber Fort", "City Palace"],
+    "status": "Book"
+
+  },
+  {
+    "id": 7,
+    "name": "Ladakh Adventure Package",
+    "image": "https://images.unsplash.com/photo-1581793745862-99fde7fa73d2",
+    "description": "Experience mountain roads, lakes and thrilling adventures.",
+    "price": "₹21,999",
+    "duration": 7,
+    "destination": "Ladakh",
+    "highlights": ["Pangong Lake", "Mountain Roads", "Adventure Ride"],
+    "status": "Available"
+
+  },
+  {
+    "id": 8,
+    "name": "Rishikesh Adventure Package",
+    "image": "https://images.unsplash.com/photo-1605640840605-14ac1855827b",
+    "description": "Enjoy river rafting, camping and mountain adventures.",
+    "price": "₹6,999",
+    "duration": 3,
+    "destination": "Rishikesh",
+    "highlights": ["River Rafting", "Camping", "Mountain Views"],
+    "status": "unavailable"
+
+  },
+  {
+    "id": 9,
+    "name": "Andaman Island Package",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3",
+    "description": "Explore tropical islands, clear water and beautiful beaches.",
+    "price": "₹19,999",
+    "duration": 6,
+    "destination": "Andaman",
+    "highlights": ["Island Visit", "Scuba Diving", "Beach Activities"],
+    "status": "Available"
+
+  },
+  {
+    "id": 10,
+    "name": "Mysore Tour Package",
+    "image": "https://images.unsplash.com/photo-1600112356915-089abb8fc71a",
+    "description": "Visit Mysore Palace, gardens and historical attractions.",
+    "price": "₹8,499",
+    "duration": 2,
+    "destination": "Mysore",
+    "highlights": ["Mysore Palace", "Brindavan Gardens", "Historical Places"],
+    "status": "Available"
+
+  }
+]

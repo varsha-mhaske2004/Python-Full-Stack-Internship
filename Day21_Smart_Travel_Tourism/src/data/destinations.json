@@ -1,0 +1,525 @@
+
+[
+  {
+    "id": 1,
+    "name": "Ooty",
+    "location": "Tamil Nadu, India",
+    "image": "https://images.unsplash.com/photo-1597074866923-dc0589150358",
+    "description": "Enjoy beautiful tea gardens, green hills and peaceful mountain views.",
+    "price": "₹9,999",
+    "category": "Hill Station",
+    "region": "South India",
+    "duration": "3 Days / 2 Nights",
+    "attractions": ["Ooty Lake", "Botanical Garden", "Doddabetta Peak", "Tea Museum"],
+    "bestTime": "October to June",
+    "travelInfo": "Nearest airport is Coimbatore. Ooty can also be reached by train and bus.",
+    "thingsToDo": [
+  "Enjoy boating at Ooty Lake",
+  "Visit the Botanical Garden",
+  "Explore beautiful tea gardens"
+],
+"foodSpecialities": [
+  "Ooty homemade chocolates",
+  "Ooty Varkey",
+  "South Indian food"
+],
+"travelTips": [
+  "Carry warm clothes",
+  "Book hotels in advance",
+  "Wear comfortable shoes"
+]
+  },
+  {
+    "id": 2,
+    "name": "Kashmir",
+    "location": "Jammu and Kashmir, India",
+    "image": "https://images.unsplash.com/photo-1595815771614-ade9d652a65d",
+    "description": "Experience beautiful valleys, Dal Lake and snow-covered mountains.",
+    "price": "₹15,000",
+    "category": "Hill Station",
+    "region": "North India",
+    "duration": "5 Days / 4 Nights",
+    "attractions": ["Dal Lake", "Gulmarg", "Pahalgam", "Sonamarg"],
+    "bestTime": "March to October",
+    "travelInfo": "Srinagar Airport is the nearest airport. Jammu railway station is another option.",
+    "thingsToDo": [
+  "Enjoy a Shikara ride on Dal Lake",
+  "Experience snow activities in Gulmarg",
+  "Explore the beautiful valleys of Pahalgam"
+],
+"foodSpecialities": [
+  "Kashmiri Wazwan",
+  "Rogan Josh",
+  "Kahwa Tea"
+],
+"travelTips": [
+  "Carry warm clothes",
+  "Check weather conditions before travelling",
+  "Book Shikara rides and hotels in advance"
+]
+  },
+  {
+    "id": 3,
+    "name": "Manali",
+    "location": "Himachal Pradesh, India",
+    "image": "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23",
+    "description": "Enjoy mountain adventures, snowfall and peaceful nature.",
+    "price": "₹12,999",
+    "category": "Hill Station",
+    "region": "North India",
+    "duration": "4 Days / 3 Nights",
+    "attractions": ["Solang Valley", "Rohtang Pass", "Hadimba Temple", "Mall Road"],
+    "bestTime": "October to February",
+    "travelInfo": "Manali can be reached by bus or car from Delhi and Chandigarh. Bhuntar is the nearest airport.",
+    "thingsToDo": [
+  "Enjoy paragliding in Solang Valley",
+  "Experience snowfall and skiing",
+  "Visit Hadimba Temple"
+],
+"foodSpecialities": [
+  "Siddu",
+  "Trout Fish",
+  "Himachali Dham"
+],
+"travelTips": [
+  "Carry warm clothes",
+  "Check road conditions before travelling",
+  "Carry comfortable shoes for sightseeing"
+]
+  },
+  {
+    "id": 4,
+    "name": "Jaipur",
+    "location": "Rajasthan, India",
+    "image": "https://images.unsplash.com/photo-1599661046827-dacff0c0f09a",
+    "description": "Discover royal palaces, beautiful forts and rich culture.",
+    "price": "₹6,999",
+    "category": "City",
+    "region": "North India",
+    "duration": "2 Days / 1 Night",
+    "attractions": ["Hawa Mahal", "Amber Fort", "City Palace", "Jantar Mantar"],
+    "bestTime": "October to March",
+    "travelInfo": "Jaipur has an international airport and railway station. Buses and taxis are also available.",
+    "thingsToDo": [
+  "Explore the beautiful Amber Fort",
+  "Visit the famous Hawa Mahal",
+  "Enjoy traditional Rajasthani shopping"
+],
+"foodSpecialities": [
+  "Dal Baati Churma",
+  "Pyaaz Kachori",
+  "Ghewar"
+],
+"travelTips": [
+  "Visit forts early in the morning",
+  "Carry comfortable footwear",
+  "Try local Rajasthani food"
+]
+  },
+  {
+    "id": 5,
+    "name": "Udaipur",
+    "location": "Rajasthan, India",
+    "image": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66",
+    "description": "Explore beautiful lakes, royal palaces and romantic views.",
+    "price": "₹7,999",
+    "category": "City",
+    "region": "North India",
+    "duration": "3 Days / 2 Nights",
+    "attractions": ["Lake Pichola", "City Palace", "Fateh Sagar Lake", "Jag Mandir"],
+    "bestTime": "September to March",
+    "travelInfo": "Udaipur has its own airport and railway station. Buses and taxis are available.",
+    "thingsToDo": [
+  "Enjoy a boat ride on Lake Pichola",
+  "Visit the beautiful City Palace",
+  "Explore the local markets"
+],
+"foodSpecialities": [
+  "Dal Baati Churma",
+  "Gatte Ki Sabzi",
+  "Mawa Kachori"
+],
+"travelTips": [
+  "Enjoy boating during sunset",
+  "Carry comfortable clothes",
+  "Book lake-view hotels in advance"
+]
+  },
+  {
+    "id": 6,
+    "name": "Goa",
+    "location": "Goa, India",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2",
+    "description": "Enjoy beautiful beaches, water sports and exciting nightlife.",
+    "price": "₹8,999",
+    "category": "Beach",
+    "region": "West India",
+    "duration": "3 Days / 2 Nights",
+    "attractions": ["Baga Beach", "Calangute Beach", "Fort Aguada", "Dudhsagar Falls"],
+    "bestTime": "November to February",
+    "travelInfo": "Goa can be reached by flight, train or bus. Dabolim and Manohar International airports serve Goa.",
+    "thingsToDo": [
+  "Enjoy water sports at Baga Beach",
+  "Explore Fort Aguada",
+  "Visit beautiful beaches and enjoy sunsets"
+],
+"foodSpecialities": [
+  "Goan Fish Curry",
+  "Prawn Balchao",
+  "Bebinca"
+],
+"travelTips": [
+  "Carry sunscreen and sunglasses",
+  "Wear comfortable beachwear",
+  "Book water sports activities in advance"
+]
+  },
+  {
+    "id": 7,
+    "name": "Mumbai",
+    "location": "Maharashtra, India",
+    "image": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f",
+    "description": "Explore the Gateway of India, Marine Drive and the city life.",
+    "price": "₹5,999",
+    "category": "City",
+    "region": "West India",
+    "duration": "2 Days / 1 Night",
+    "attractions": ["Gateway of India", "Marine Drive", "Elephanta Caves", "Juhu Beach"],
+    "bestTime": "November to February",
+    "travelInfo": "Mumbai is well connected by air, railway and road. Chhatrapati Shivaji Maharaj International Airport serves the city.",
+    "thingsToDo": [
+  "Visit the Gateway of India",
+  "Enjoy the beautiful view at Marine Drive",
+  "Explore Elephanta Caves"
+],
+"foodSpecialities": [
+  "Vada Pav",
+  "Pav Bhaji",
+  "Mumbai Street Chaat"
+],
+"travelTips": [
+  "Use local trains and metro for travelling",
+  "Avoid peak-hour traffic",
+  "Carry an umbrella during monsoon"
+]
+  },
+  {
+    "id": 8,
+    "name": "Agra",
+    "location": "Uttar Pradesh, India",
+    "image": "https://images.unsplash.com/photo-1564507592333-c60657eea523",
+    "description": "Discover the Taj Mahal and India's beautiful Mughal heritage.",
+    "price": "₹6,999",
+    "category": "Heritage",
+    "region": "North India",
+    "duration": "2 Days / 1 Night",
+    "attractions": ["Taj Mahal", "Agra Fort", "Fatehpur Sikri", "Mehtab Bagh"],
+    "bestTime": "October to March",
+    "travelInfo": "Agra can be reached by train, bus or car from Delhi. Agra also has an airport.",
+    "thingsToDo": [
+  "Visit the beautiful Taj Mahal",
+  "Explore Agra Fort",
+  "Enjoy shopping for local handicrafts"
+],
+"foodSpecialities": [
+  "Agra Petha",
+  "Bedai and Jalebi",
+  "Mughlai Biryani"
+],
+"travelTips": [
+  "Visit the Taj Mahal early in the morning",
+  "Check monument opening days before visiting",
+  "Carry comfortable footwear"
+]
+  },
+  {
+    "id": 9,
+    "name": "Kerala",
+    "location": "Kerala, India",
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944",
+    "description": "Experience peaceful backwaters, houseboats and green landscapes.",
+    "price": "₹12,999",
+    "category": "Backwater",
+    "region": "South India",
+    "duration": "4 Days / 3 Nights",
+    "attractions": ["Alleppey Backwaters", "Munnar", "Kochi", "Thekkady"],
+    "bestTime": "September to March",
+    "travelInfo": "Kerala has several airports and railway stations. Buses and taxis connect major tourist destinations.",
+    "thingsToDo": [
+  "Enjoy a houseboat ride in Alleppey",
+  "Explore tea gardens in Munnar",
+  "Experience a traditional Kerala village"
+],
+"foodSpecialities": [
+  "Appam with Stew",
+  "Kerala Sadya",
+  "Puttu and Kadala Curry"
+],
+"travelTips": [
+  "Carry light cotton clothes",
+  "Try a traditional houseboat stay",
+  "Carry an umbrella during monsoon"
+]
+  },
+  {
+    "id": 10,
+    "name": "Lonavala",
+    "location": "Maharashtra, India",
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "description": "Enjoy green hills, waterfalls and beautiful natural scenery.",
+    "price": "₹4,999",
+    "category": "Hill Station",
+    "region": "West India",
+    "duration": "2 Days / 1 Night",
+    "attractions": ["Tiger Point", "Bhushi Dam", "Karla Caves", "Lohagad Fort"],
+    "bestTime": "June to September",
+    "travelInfo": "Lonavala is easily accessible by train, bus and car from Mumbai and Pune.",
+    "thingsToDo": [
+  "Enjoy the beautiful views at Tiger Point",
+  "Visit Bhushi Dam during monsoon",
+  "Explore the historic Lohagad Fort"
+],
+"foodSpecialities": [
+  "Chikki",
+  "Vada Pav",
+  "Misal Pav"
+],
+"travelTips": [
+  "Carry raincoats during monsoon",
+  "Wear comfortable trekking shoes",
+  "Check weather conditions before visiting waterfalls"
+]
+  },
+  {
+    "id": 11,
+    "name": "Darjeeling",
+    "location": "West Bengal, India",
+    "image": "https://images.unsplash.com/photo-1544735716-392fe2489ffa",
+    "description": "Explore tea gardens, toy trains and beautiful Himalayan views.",
+    "price": "₹14,999",
+    "category": "Hill Station",
+    "region": "East India",
+    "duration": "4 Days / 3 Nights",
+    "attractions": ["Tiger Hill", "Batasia Loop", "Tea Gardens", "Darjeeling Himalayan Railway"],
+    "bestTime": "March to May and October to November",
+    "travelInfo": "Bagdogra is the nearest airport. New Jalpaiguri is the nearest major railway station.",
+    "thingsToDo": [
+  "Enjoy a ride on the Darjeeling Toy Train",
+  "Watch sunrise from Tiger Hill",
+  "Explore beautiful tea gardens"
+],
+"foodSpecialities": [
+  "Momos",
+  "Thukpa",
+  "Darjeeling Tea"
+],
+"travelTips": [
+  "Carry warm clothes",
+  "Book toy train tickets in advance",
+  "Start early for Tiger Hill sunrise"
+]
+  },
+  {
+    "id": 12,
+    "name": "Rishikesh",
+    "location": "Uttarakhand, India",
+    "image": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3",
+    "description": "Enjoy river rafting, adventure activities and peaceful surroundings.",
+    "price": "₹10,999",
+    "category": "Adventure",
+    "region": "North India",
+    "duration": "3 Days / 2 Nights",
+    "attractions": ["Laxman Jhula", "Ram Jhula", "Triveni Ghat", "Neer Garh Waterfall"],
+    "bestTime": "September to November and March to May",
+    "travelInfo": "Dehradun Airport is the nearest airport. Haridwar railway station is a nearby rail connection.",
+    "thingsToDo": [
+  "Enjoy river rafting in the Ganga",
+  "Visit Laxman Jhula and Ram Jhula",
+  "Experience Ganga Aarti at Triveni Ghat"
+],
+"foodSpecialities": [
+  "Aloo Puri",
+  "Garhwali Thali",
+  "Bal Mithai"
+],
+"travelTips": [
+  "Wear comfortable clothes for adventure activities",
+  "Follow safety instructions during river rafting",
+  "Carry comfortable walking shoes"
+]
+  },
+  {
+    "id": 13,
+    "name": "Andaman",
+    "location": "Andaman and Nicobar Islands, India",
+    "image": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57",
+    "description": "Discover crystal-clear water, tropical beaches and island beauty.",
+    "price": "₹35,999",
+    "category": "Beach",
+    "region": "South India",
+    "duration": "5 Days / 4 Nights",
+    "attractions": ["Radhanagar Beach", "Cellular Jail", "Ross Island", "Elephant Beach"],
+    "bestTime": "October to May",
+    "travelInfo": "Port Blair can be reached by flight from major Indian cities. Ships are also available from selected ports.",
+    "thingsToDo": [
+  "Enjoy scuba diving and snorkeling",
+  "Visit Radhanagar Beach",
+  "Explore beautiful islands by boat"
+],
+"foodSpecialities": [
+  "Seafood Curry",
+  "Grilled Fish",
+  "Coconut Prawn Curry"
+],
+"travelTips": [
+  "Carry sunscreen and sunglasses",
+  "Book ferry tickets in advance",
+  "Follow safety guidelines during water activities"
+]
+  },
+  {
+    "id": 14,
+    "name": "Mysore",
+    "location": "Karnataka, India",
+    "image": "https://images.unsplash.com/photo-1600112356915-089abb8fc71a",
+    "description": "Visit the grand Mysore Palace and explore local culture.",
+    "price": "₹8,999",
+    "category": "Heritage",
+    "region": "South India",
+    "duration": "2 Days / 1 Night",
+    "attractions": ["Mysore Palace", "Chamundi Hills", "Brindavan Gardens", "St. Philomena's Church"],
+    "bestTime": "October to March",
+    "travelInfo": "Mysore is connected by train, bus and road. Bengaluru International Airport is the nearest major airport.",
+    "thingsToDo": [
+  "Explore the grand Mysore Palace",
+  "Visit Chamundi Hills",
+  "Enjoy the beautiful Brindavan Gardens"
+],
+"foodSpecialities": [
+  "Mysore Masala Dosa",
+  "Mysore Pak",
+  "Bisi Bele Bath"
+],
+"travelTips": [
+  "Visit Mysore Palace in the evening",
+  "Try authentic local food",
+  "Book accommodation in advance during festivals"
+]
+  },
+  {
+    "id": 15,
+    "name": "Ranthambore",
+    "location": "Rajasthan, India",
+    "image": "https://images.unsplash.com/photo-1511497584788-876760111969",
+    "description": "Experience wildlife safaris and explore the natural forest.",
+    "price": "₹18,999",
+    "category": "Wildlife",
+    "region": "North India",
+    "duration": "3 Days / 2 Nights",
+    "attractions": ["Ranthambore National Park", "Ranthambore Fort", "Padam Lake", "Trinetra Ganesh Temple"],
+    "bestTime": "October to June",
+    "travelInfo": "Sawai Madhopur is the nearest railway station. Jaipur is the nearest major airport.",
+    "thingsToDo": [
+  "Enjoy a wildlife safari",
+  "Explore Ranthambore National Park",
+  "Visit the historic Ranthambore Fort"
+],
+"foodSpecialities": [
+  "Dal Baati Churma",
+  "Gatte Ki Sabzi",
+  "Rajasthani Thali"
+],
+"travelTips": [
+  "Book safari tickets in advance",
+  "Carry binoculars for wildlife watching",
+  "Follow forest safety guidelines"
+]
+  },
+  {
+    "id": 16,
+    "name": "Bali",
+    "location": "Bali, Indonesia",
+    "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+    "description": "Explore tropical beaches, beautiful temples and green rice terraces.",
+    "price": "₹45,999",
+    "category": "Beach",
+    "region": "International",
+    "duration": "5 Days / 4 Nights",
+    "attractions": ["Uluwatu Temple", "Kuta Beach", "Ubud Rice Terraces", "Tanah Lot"],
+    "bestTime": "April to October",
+    "travelInfo": "Ngurah Rai International Airport in Denpasar is the main airport serving Bali.",
+    "thingsToDo": [
+  "Visit beautiful Uluwatu Temple",
+  "Explore Ubud Rice Terraces",
+  "Enjoy water activities at Kuta Beach"
+],
+"foodSpecialities": [
+  "Nasi Goreng",
+  "Mie Goreng",
+  "Satay"
+],
+"travelTips": [
+  "Carry sunscreen and light clothes",
+  "Respect local temple traditions",
+  "Keep some local currency for shopping"
+]
+  },
+  {
+    "id": 17,
+    "name": "Dubai",
+    "location": "Dubai, UAE",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c",
+    "description": "Discover Burj Khalifa, desert safaris and luxurious city attractions.",
+    "price": "₹39,999",
+    "category": "City",
+    "region": "International",
+    "duration": "4 Days / 3 Nights",
+    "attractions": ["Burj Khalifa", "Dubai Mall", "Palm Jumeirah", "Desert Safari"],
+    "bestTime": "November to March",
+    "travelInfo": "Dubai International Airport connects the city with major international destinations.",
+    "thingsToDo": [
+  "Visit the Burj Khalifa",
+  "Enjoy a desert safari",
+  "Explore Dubai Mall and Palm Jumeirah"
+],
+"foodSpecialities": [
+  "Shawarma",
+  "Al Machboos",
+  "Luqaimat"
+],
+"travelTips": [
+  "Carry light and comfortable clothes",
+  "Book popular attractions in advance",
+  "Stay hydrated during outdoor activities"
+]
+  },
+  {
+    "id": 18,
+    "name": "Switzerland",
+    "location": "Switzerland, Europe",
+    "image": "https://images.unsplash.com/photo-1531366936337-7c912a4589a7",
+    "description": "Enjoy snow-covered Alps, beautiful lakes and charming mountain villages.",
+    "price": "₹89,999",
+    "category": "Hill Station",
+    "region": "International",
+    "duration": "6 Days / 5 Nights",
+    "attractions": ["Jungfraujoch", "Lake Geneva", "Mount Titlis", "Interlaken"],
+    "bestTime": "April to June and September to October",
+    "travelInfo": "Switzerland can be reached through Zurich or Geneva international airports. Trains connect major cities and tourist areas.",
+    "thingsToDo": [
+  "Enjoy the scenic views of the Swiss Alps",
+  "Visit Jungfraujoch and Mount Titlis",
+  "Explore beautiful villages in Interlaken"
+],
+"foodSpecialities": [
+  "Swiss Cheese Fondue",
+  "Raclette",
+  "Swiss Chocolate"
+],
+"travelTips": [
+  "Carry warm clothes",
+  "Book mountain train tickets in advance",
+  "Check weather conditions before sightseeing"
+]
+  }
+]
