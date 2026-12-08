@@ -17,6 +17,7 @@ import Destinations from "./pages/Destinations";
 import DestinationDetails from "./pages/DestinationDetails";
 import Packages from "./pages/Packages";
 import About from "./pages/About";
+import Contact from "./pages/Contact";
 import NotFound from "./pages/NotFound";
 import Login from "./pages/Login";
 import Signup from "./pages/Signup";
@@ -33,16 +34,6 @@ import ManageOffers from "./admin/pages/ManageOffers";
 import AdminSettings from "./admin/pages/AdminSettings";
 
 import "./App.css";
-
-// Contact Page
-function Contact() {
-  return (
-    <section className="page-content">
-      <h1>Contact Us</h1>
-      <p>Have a travel question? Get in touch with us.</p>
-    </section>
-  );
-}
 
 // User Website Layout
 function PublicLayout() {
@@ -109,8 +100,11 @@ function App() {
           />
 
           <Route path="packages" element={<Packages />} />
+
           <Route path="favourites" element={<Favourites />} />
+
           <Route path="about" element={<About />} />
+
           <Route path="contact" element={<Contact />} />
 
           <Route path="*" element={<NotFound />} />
